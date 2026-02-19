@@ -1,0 +1,1464 @@
+{"id": 0, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1, "pred": ["```json\n{\n  \"answer\": 4\n}\n```"], "gt": "Option 4"}
+{"id": 2, "pred": ["{\"answer\": \"Option 3: casey generalstore\"}"], "gt": "Option 3"}
+{"id": 3, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 4, "pred": ["```json\n{\n  \"answer\": \"Option 2\"\n}\n```"], "gt": "Option 2"}
+{"id": 5, "pred": ["```json\n{\n  \"answer\": \"Option 3\"\n}\n```"], "gt": "Option 5"}
+{"id": 6, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 5"}
+{"id": 7, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 8, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 9, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 1"}
+{"id": 10, "pred": ["{\"answer\": \"Option 4:  health insurance for old parents\"}"], "gt": "Option 4"}
+{"id": 11, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 12, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 13, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 14, "pred": ["{\"answer\": \"Option 4: old parents with blood pressure\"}"], "gt": "Option 4"}
+{"id": 15, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 16, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 17, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 2"}
+{"id": 18, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 19, "pred": ["{\"answer\": \"Option 2: hair shampoo and hair conditioner bottle\"}"], "gt": "Option 2"}
+{"id": 20, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 21, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 22, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 23, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 24, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 25, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 4"}
+{"id": 26, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 27, "pred": ["```json\n{\"answer\": \"4\"}\n```"], "gt": "Option 4"}
+{"id": 28, "pred": ["```json\n{\"answer\": \"Option 1\"}\n```"], "gt": "Option 1"}
+{"id": 29, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 5"}
+{"id": 30, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 31, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 2"}
+{"id": 32, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 33, "pred": ["{\"answer\": \"Option 4: selling a car to happy customers\"}"], "gt": "Option 4"}
+{"id": 34, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 35, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 36, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 37, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 38, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 39, "pred": ["{\"answer\": \"Option 3: a man handing business card to a lady in supermarket\"}"], "gt": "Option 3"}
+{"id": 40, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 41, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 42, "pred": ["{\"answer\": 1}"], "gt": "Option 1"}
+{"id": 43, "pred": ["```json\n{\"answer\": \"Option 3\"}\n```"], "gt": "Option 3"}
+{"id": 44, "pred": ["{\"answer\": \"Option 3: Advance Autoparts advertisement logo, Car garage, standing car with engine oil being poured\"}"], "gt": "Option 3"}
+{"id": 45, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 46, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 47, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 48, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 49, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 50, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 51, "pred": ["{\"answer\": \"Option 2: industrial tools and household hardware, Stanley Black Decker\"}"], "gt": "Option 2"}
+{"id": 52, "pred": ["{\"answer\": \"Option 5:  luxurious new construction homes\"}"], "gt": "Option 5"}
+{"id": 53, "pred": ["{\"answer\": \"Option 3: Uber Technologies advertisement\"}"], "gt": "Option 3"}
+{"id": 54, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 55, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 56, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 57, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 1"}
+{"id": 58, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 59, "pred": ["{\"answer\": \"Option 8\"}"], "gt": "Option 4"}
+{"id": 60, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 61, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 62, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 63, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 64, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 65, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 66, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 67, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 68, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 69, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 70, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 71, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 72, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 73, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 74, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 75, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 76, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 77, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 78, "pred": ["{\"answer\": 5}"], "gt": "Option 5"}
+{"id": 79, "pred": ["```json\n{\"answer\": 4}\n```"], "gt": "Option 1"}
+{"id": 80, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 81, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 82, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 1"}
+{"id": 83, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 84, "pred": ["{\"answer\": \"Option 3: gucci ladies bag\"}"], "gt": "Option 3"}
+{"id": 85, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 86, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 87, "pred": ["{\"answer\": \"Option 3: heinz tomato ketchup pour on bread\"}"], "gt": "Option 3"}
+{"id": 88, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 89, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 90, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 91, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 92, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 93, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 94, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 95, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 96, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 97, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 98, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 1"}
+{"id": 99, "pred": ["```json\n{\n  \"answer\": \"Option 5\"\n}\n```"], "gt": "Option 5"}
+{"id": 100, "pred": ["{\"answer\": \"5\"}"], "gt": "Option 5"}
+{"id": 101, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 102, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 103, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 104, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 105, "pred": ["{\"answer\": \"Option 4: burts bees balm\"}"], "gt": "Option 4"}
+{"id": 106, "pred": ["{\"answer\": \"Option 3: lady with burts bees product\"}"], "gt": "Option 3"}
+{"id": 107, "pred": ["{\"answer\": \"Option 5: Sporting Goods\"}"], "gt": "Option 1"}
+{"id": 108, "pred": ["```json\n{\n  \"answer\": 4\n}\n```"], "gt": "Option 4"}
+{"id": 109, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 110, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 111, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 112, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 113, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 114, "pred": ["{\"answer\": \"Option 4: uber driver with passenger\"}"], "gt": "Option 4"}
+{"id": 115, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 116, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 117, "pred": ["{\"answer\": \"Option 2: woman in light blue khadi kurta\"}"], "gt": "Option 2"}
+{"id": 118, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 119, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 120, "pred": ["{\"answer\": \"Option 2: light transparent blue lancome bottle\"}"], "gt": "Option 2"}
+{"id": 121, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 122, "pred": ["{\"answer\": \"Option 5: wework building your workspace\"}"], "gt": "Option 5"}
+{"id": 123, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 124, "pred": ["{\"answer\": \"Option 2: wework building your workspace\"}"], "gt": "Option 2"}
+{"id": 125, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 126, "pred": ["{\"answer\": \"Option 3: american express ad\"}"], "gt": "Option 3"}
+{"id": 127, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 128, "pred": ["{\"answer\": \"Option 3: american express ad  card\"}"], "gt": "Option 3"}
+{"id": 129, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 130, "pred": ["```json\n{\n  \"answer\": 3\n}\n```"], "gt": "Option 1"}
+{"id": 131, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 132, "pred": ["{\"answer\": \"Option 3: burlington store ad ladies men wear\"}"], "gt": "Option 3"}
+{"id": 133, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 134, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 135, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 136, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 137, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 138, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 139, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 140, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 141, "pred": ["{\"answer\": \"Option 2: gucci ad with women\"}"], "gt": "Option 2"}
+{"id": 142, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 143, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 144, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 145, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 146, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 4"}
+{"id": 147, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 148, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 149, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 2"}
+{"id": 150, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 151, "pred": ["{\"answer\": 5}"], "gt": "Option 5"}
+{"id": 152, "pred": ["{\"answer\": \"4\"}"], "gt": "Option 4"}
+{"id": 153, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 154, "pred": ["```json\n{\n  \"answer\": \"Option 4\"\n}\n```"], "gt": "Option 4"}
+{"id": 155, "pred": ["```json\n{\n  \"answer\": \"Option 5\"\n}\n```"], "gt": "Option 5"}
+{"id": 156, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 2"}
+{"id": 157, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 3"}
+{"id": 158, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 159, "pred": ["```json\n{\n  \"answer\": \"Option 3\"\n}\n```"], "gt": "Option 2"}
+{"id": 160, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 161, "pred": ["{\"answer\": \"Option 3: woman demonstrating an app.\"}"], "gt": "Option 2"}
+{"id": 162, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 163, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 164, "pred": ["{\"answer\": \"Option 3: red colored N\"}"], "gt": "Option 3"}
+{"id": 165, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 166, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 167, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 168, "pred": ["```json\n{\n  \"answer\": 4\n}\n```"], "gt": "Option 1"}
+{"id": 169, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 170, "pred": ["```json\n{\n  \"answer\": 2\n}\n```"], "gt": "Option 3"}
+{"id": 171, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 1"}
+{"id": 172, "pred": ["{\"answer\": \"Option 2: food\"}"], "gt": "Option 2"}
+{"id": 173, "pred": ["{\"answer\": \"Option 1: fries fromm potato\"}"], "gt": "Option 1"}
+{"id": 174, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 175, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 176, "pred": ["{\"answer\": \"Option 3: Sherwin-Williams Paints, Stains, Supplies and Coating Solutions\"}"], "gt": "Option 3"}
+{"id": 177, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 2"}
+{"id": 178, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 179, "pred": ["{\"answer\": \"Option 4: cut mangoes\"}"], "gt": "Option 4"}
+{"id": 180, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 181, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 2"}
+{"id": 182, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 183, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 4"}
+{"id": 184, "pred": ["```json\n{\"answer\": \"Option 5\"}\n```"], "gt": "Option 2"}
+{"id": 185, "pred": ["```json\n{\"answer\": \"Option 1\"}\n```"], "gt": "Option 1"}
+{"id": 186, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 187, "pred": ["```json\n{\"answer\": \"Option 5\"}\n```"], "gt": "Option 4"}
+{"id": 188, "pred": ["```json\n{\"answer\": \"Option 3\"}\n```"], "gt": "Option 3"}
+{"id": 189, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 2"}
+{"id": 190, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 2"}
+{"id": 191, "pred": ["```json\n{\"answer\": \"Option 1\"}\n```"], "gt": "Option 1"}
+{"id": 192, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 193, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 3"}
+{"id": 194, "pred": ["{\"answer\": \"Option 2: sofi app\"}"], "gt": "Option 2"}
+{"id": 195, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 2"}
+{"id": 196, "pred": ["```json\n{\"answer\": \"Option 1\"}\n```"], "gt": "Option 1"}
+{"id": 197, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 2"}
+{"id": 198, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 199, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 200, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 201, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 202, "pred": ["```json\n{\n  \"answer\": 5\n}\n```"], "gt": "Option 5"}
+{"id": 203, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 204, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 205, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 206, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 207, "pred": ["{\"answer\": \"Option 4: healthy drinks with coffee bean & tea leaf brand\"}"], "gt": "Option 4"}
+{"id": 208, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 209, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 210, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 211, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 212, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 213, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 214, "pred": ["```json\n{\n  \"answer\": 5\n}\n```"], "gt": "Option 5"}
+{"id": 215, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 216, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 217, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 218, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 219, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 220, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 221, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 222, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 3"}
+{"id": 223, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 1"}
+{"id": 224, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 4"}
+{"id": 225, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 226, "pred": ["```json\n{\n  \"answer\": 1\n}\n```"], "gt": "Option 1"}
+{"id": 227, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 228, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 2"}
+{"id": 229, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 230, "pred": ["```json\n{\n  \"answer\": 5\n}\n```"], "gt": "Option 1"}
+{"id": 231, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 232, "pred": ["```json\n{\"answer\": \"None of the above\"}\n```"], "gt": "Option 4"}
+{"id": 233, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 234, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 4"}
+{"id": 235, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 3"}
+{"id": 236, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 237, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 1"}
+{"id": 238, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 239, "pred": ["{\"answer\": \"Option 3: ford old car\"}"], "gt": "Option 3"}
+{"id": 240, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 241, "pred": ["{\"answer\": \"Option 5: a louis vuitton bag\"}"], "gt": "Option 5"}
+{"id": 242, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 243, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 244, "pred": ["{\"answer\": \"Option 3: louis vuiton a man wearing 3 piece suit\"}"], "gt": "Option 3"}
+{"id": 245, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 246, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 247, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 248, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 3"}
+{"id": 249, "pred": ["{\"answer\": \"Option 2: wayfair\"}"], "gt": "Option 2"}
+{"id": 250, "pred": ["{\"answer\": \"Option 3: wayfair logo\"}"], "gt": "Option 3"}
+{"id": 251, "pred": ["{\"answer\": \"Option 2: wayfair company's logo\"}"], "gt": "Option 2"}
+{"id": 252, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 253, "pred": ["```json\n{\n  \"answer\": \"Option 2\"\n}\n```"], "gt": "Option 2"}
+{"id": 254, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 255, "pred": ["```json\n{\"answer\": \"Option 5\"}\n```"], "gt": "Option 2"}
+{"id": 256, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 257, "pred": ["```json\n{\n  \"answer\": 1\n}\n```"], "gt": "Option 1"}
+{"id": 258, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 259, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 260, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 261, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 262, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 263, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 5"}
+{"id": 264, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 265, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 266, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 2"}
+{"id": 267, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 268, "pred": ["{\"answer\": \"Option 5: family,playing,tennis\"}"], "gt": "Option 5"}
+{"id": 269, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 270, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 271, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 272, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 3"}
+{"id": 273, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 274, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 275, "pred": ["```json\n{\"answer\": \"Option 5\"}\n```"], "gt": "Option 5"}
+{"id": 276, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 4"}
+{"id": 277, "pred": ["```json\n{\"answer\": 4}\n```"], "gt": "Option 4"}
+{"id": 278, "pred": ["```json\n{\"answer\": \"Option 3\"}\n```"], "gt": "Option 3"}
+{"id": 279, "pred": ["{\"answer\": \"Option 4: amazon box\"}"], "gt": "Option 4"}
+{"id": 280, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 281, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 282, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 283, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 284, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 285, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 286, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 4"}
+{"id": 287, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 288, "pred": ["{\"answer\": 2}"], "gt": "Option 2"}
+{"id": 289, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 290, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 291, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 292, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 293, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 2"}
+{"id": 294, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 295, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 296, "pred": ["{\"answer\": \"Option 5: louis voitton watches\"}"], "gt": "Option 1"}
+{"id": 297, "pred": ["{\"answer\": \"Option 4: money heist korea written title\"}"], "gt": "Option 4"}
+{"id": 298, "pred": ["```json\n{\n  \"answer\": \"Option 4\"\n}\n```"], "gt": "Option 4"}
+{"id": 299, "pred": ["{\"answer\": \"Option 2: netflix big red n\"}"], "gt": "Option 2"}
+{"id": 300, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 2"}
+{"id": 301, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 302, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 303, "pred": ["{\"answer\": \"Option 3: money heist korea written title\"}"], "gt": "Option 3"}
+{"id": 304, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 305, "pred": ["{\"answer\": \"Option 2: netflix big red n\"}"], "gt": "Option 2"}
+{"id": 306, "pred": ["```json\n{\"answer\": \"None of the options\"}\n```"], "gt": "Option 3"}
+{"id": 307, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 2"}
+{"id": 308, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 309, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 2"}
+{"id": 310, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 4"}
+{"id": 311, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 3"}
+{"id": 312, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 1"}
+{"id": 313, "pred": ["```json\n{\"answer\": \"Option 5\"}\n```"], "gt": "Option 5"}
+{"id": 314, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 4"}
+{"id": 315, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 4"}
+{"id": 316, "pred": ["```json\n{\n  \"answer\": \"None of the options match the content of the images.\"\n}\n```"], "gt": "Option 4"}
+{"id": 317, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 318, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 319, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 2"}
+{"id": 320, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 321, "pred": ["```json\n{\n  \"answer\": 4\n}\n```"], "gt": "Option 4"}
+{"id": 322, "pred": ["```json\n{\"answer\": \"None of the options\"}\n```"], "gt": "Option 2"}
+{"id": 323, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 2"}
+{"id": 324, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 325, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 326, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 327, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 328, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 329, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 4"}
+{"id": 330, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 331, "pred": ["{\"answer\": \"Option 4: Cisco system company\"}"], "gt": "Option 4"}
+{"id": 332, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 333, "pred": ["```json\n{\"answer\": 5}\n```"], "gt": "Option 5"}
+{"id": 334, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 335, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 336, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 337, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 3"}
+{"id": 338, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 339, "pred": ["```json\n{\"answer\": \"Option 3\"}\n```"], "gt": "Option 2"}
+{"id": 340, "pred": ["```json\n{\"answer\": 0}\n```"], "gt": "Option 3"}
+{"id": 341, "pred": ["{\"answer\": \"Option 2: ryzen 9 amd cpu\"}"], "gt": "Option 2"}
+{"id": 342, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 343, "pred": ["```json\n{\"answer\": 5}\n```"], "gt": "Option 5"}
+{"id": 344, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 345, "pred": ["```json\n{\n  \"answer\": 2\n}\n```"], "gt": "Option 2"}
+{"id": 346, "pred": ["{\"answer\": \"Option 3: ford woods offroading\"}"], "gt": "Option 3"}
+{"id": 347, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 348, "pred": ["```json\n{\n  \"answer\": \"Option 3\"\n}\n```"], "gt": "Option 3"}
+{"id": 349, "pred": ["{\"answer\": \"Option 4: keurig drpepper coffee maker ellen show\"}"], "gt": "Option 4"}
+{"id": 350, "pred": ["{\"answer\": \"Option 5: free coffee maker, ellen show\"}"], "gt": "Option 5"}
+{"id": 351, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 352, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 353, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 354, "pred": ["{\"answer\": \"Option 2: square business solutions\"}"], "gt": "Option 2"}
+{"id": 355, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 356, "pred": ["{\"answer\": \"Option 1: uber tipsyelves, uber sweater\"}"], "gt": "Option 1"}
+{"id": 357, "pred": ["{\"answer\": \"Option 5: tipsyelves (uber) gifting\"}"], "gt": "Option 5"}
+{"id": 358, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 359, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 360, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 5"}
+{"id": 361, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 362, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 363, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 364, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 365, "pred": ["{\"answer\": 3}"], "gt": "Option 3"}
+{"id": 366, "pred": ["```json\n{\"answer\": \"None of the above\"}\n```"], "gt": "Option 1"}
+{"id": 367, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 5"}
+{"id": 368, "pred": ["{\"answer\": \"Option 2: avita kidney saving recipes\"}"], "gt": "Option 2"}
+{"id": 369, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 370, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 371, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 372, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 373, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 374, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 375, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 376, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 377, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 378, "pred": ["{\"answer\": \"Option 3: Regions Financial company ads\"}"], "gt": "Option 3"}
+{"id": 379, "pred": ["```json\n{\n  \"answer\": \"Option 4: sofi finance company\"\n}\n```"], "gt": "Option 4"}
+{"id": 380, "pred": ["```json\n{\n  \"answer\": \"Option 4\"\n}\n```"], "gt": "Option 4"}
+{"id": 381, "pred": ["{\"answer\": \"Option 4: actor deepak dobriyal\"}"], "gt": "Option 4"}
+{"id": 382, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 383, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 384, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 385, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 386, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 387, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 388, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 389, "pred": ["```json\n{\n  \"answer\": 3\n}\n```"], "gt": "Option 3"}
+{"id": 390, "pred": ["{\"answer\": \"None of the above\"}"], "gt": "Option 1"}
+{"id": 391, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 392, "pred": ["{\"answer\": \"Option 2: three barbers outside their shops waiting for customers\"}"], "gt": "Option 2"}
+{"id": 393, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 394, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 395, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 1"}
+{"id": 396, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 397, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 398, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 4"}
+{"id": 399, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 1"}
+{"id": 400, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 401, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 402, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 403, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 404, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 405, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 406, "pred": ["{\"answer\": \"Option 2: a man playing baseball and practicing hard\"}"], "gt": "Option 5"}
+{"id": 407, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 408, "pred": ["```json\n{\n  \"answer\": 5\n}\n```"], "gt": "Option 5"}
+{"id": 409, "pred": ["```json\n{\n  \"answer\": 4\n}\n```"], "gt": "Option 2"}
+{"id": 410, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 411, "pred": ["{\"answer\": \"Option 3: amazon,((alexa)),voice assisstant\"}"], "gt": "Option 3"}
+{"id": 412, "pred": ["{\"answer\": \"Option 3: amazon,((alexa)),voice assisstant\"}"], "gt": "Option 3"}
+{"id": 413, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 414, "pred": ["{\"answer\": \"Option 2: audiobook, alexa\"}"], "gt": "Option 2"}
+{"id": 415, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 416, "pred": ["{\"answer\": \"Option 3: (((gucci))), (jared leto), commercial, pretty\"}"], "gt": "Option 3"}
+{"id": 417, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 418, "pred": ["{\"answer\": \"Option 4: gucci, advertisement\"}"], "gt": "Option 4"}
+{"id": 419, "pred": ["{\"answer\": \"Option 2: heinz, ketchup\"}"], "gt": "Option 2"}
+{"id": 420, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 421, "pred": ["{\"answer\": \"Option 4: pay bill, restraunt\"}"], "gt": "Option 4"}
+{"id": 422, "pred": ["{\"answer\": \"Option 5: Neiman Marcus, luxury, retail, clothes\"}"], "gt": "Option 5"}
+{"id": 423, "pred": ["{\"answer\": \"Option 4: Neiman Marcus, clothes, models, pretty\"}"], "gt": "Option 4"}
+{"id": 424, "pred": ["{\"answer\": \"Option 1: Neiman Marcus, store, extravagant\"}"], "gt": "Option 1"}
+{"id": 425, "pred": ["{\"answer\": \"Option 3: netflix,narcos\"}"], "gt": "Option 3"}
+{"id": 426, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 427, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 428, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 429, "pred": ["{\"answer\": \"Option 4: Thermofisher Scientific, car, testubes, medical, centrifugal, experiment\"}"], "gt": "Option 4"}
+{"id": 430, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 4"}
+{"id": 431, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 432, "pred": ["{\"answer\": \"Option 3: (vaicom), south indian, movie ,wedding\"}"], "gt": "Option 3"}
+{"id": 433, "pred": ["{\"answer\": \"Option 3: Waste Management, recycle\"}"], "gt": "Option 3"}
+{"id": 434, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 435, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 436, "pred": ["{\"answer\": \"Option 3: dunkin's donut\"}"], "gt": "Option 3"}
+{"id": 437, "pred": ["{\"answer\": \"Option 4: dunkin's donut\"}"], "gt": "Option 4"}
+{"id": 438, "pred": ["{\"answer\": \"5\"}"], "gt": "Option 5"}
+{"id": 439, "pred": ["{\"answer\": \"Option 2: 1.Pg&E windmillls\"}"], "gt": "Option 2"}
+{"id": 440, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 441, "pred": ["```json\n{\n  \"answer\": \"Option 3\"\n}\n```"], "gt": "Option 3"}
+{"id": 442, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 443, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 444, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 445, "pred": ["{\"answer\": \"Option 2: Nvidia, tom raider 2\"}"], "gt": "Option 2"}
+{"id": 446, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 447, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 448, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 449, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 450, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 451, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 452, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 453, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 454, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 455, "pred": ["{\"answer\": \"A building with name as costco wholesale, a tree near to that building and a man and woman entering that building\"}"], "gt": "Option 1"}
+{"id": 456, "pred": ["{\"answer\": \"Option 3: fancy tractor fancy tractor\"}"], "gt": "Option 3"}
+{"id": 457, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 4"}
+{"id": 458, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 459, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 460, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 461, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 462, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 463, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 464, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 465, "pred": ["```json\n{\n  \"answer\": 5\n}\n```"], "gt": "Option 5"}
+{"id": 466, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 1"}
+{"id": 467, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 468, "pred": ["```json\n{\n  \"answer\": 4\n}\n```"], "gt": "Option 1"}
+{"id": 469, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 470, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 471, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 472, "pred": ["```json\n{\"answer\": \"Option 3\"}\n```"], "gt": "Option 3"}
+{"id": 473, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 2"}
+{"id": 474, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 475, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 476, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 2"}
+{"id": 477, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 478, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 479, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 480, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 481, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 482, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 483, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 484, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 3"}
+{"id": 485, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 486, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 487, "pred": ["{\"answer\": \"Option 5: air products and chemical\"}"], "gt": "Option 5"}
+{"id": 488, "pred": ["{\"answer\": \"Option 1: air products and chemical company ,science lab\"}"], "gt": "Option 1"}
+{"id": 489, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 490, "pred": ["{\"answer\": \"Option 3: gshock watch\"}"], "gt": "Option 3"}
+{"id": 491, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 492, "pred": ["{\"answer\": \"Option 2:  sporting good company\"}"], "gt": "Option 2"}
+{"id": 493, "pred": ["{\"answer\": \"Option 3:  sporting good company with goods inside\"}"], "gt": "Option 3"}
+{"id": 494, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 495, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 496, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 497, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 498, "pred": ["```json\n{\n  \"answer\": \"Option 3\"\n}\n```"], "gt": "Option 3"}
+{"id": 499, "pred": ["```json\n{\n  \"answer\": \"Option 5\"\n}\n```"], "gt": "Option 5"}
+{"id": 500, "pred": ["```json\n{\n  \"answer\": \"Option 3\"\n}\n```"], "gt": "Option 3"}
+{"id": 501, "pred": ["```json\n{\n  \"answer\": \"Option 5\"\n}\n```"], "gt": "Option 5"}
+{"id": 502, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 503, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 504, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 505, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 506, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 507, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 508, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 509, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 510, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 511, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 512, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 513, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 514, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 515, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 1"}
+{"id": 516, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 517, "pred": ["```json\n{\n  \"answer\": 4\n}\n```"], "gt": "Option 4"}
+{"id": 518, "pred": ["```json\n{\n  \"answer\": 2\n}\n```"], "gt": "Option 2"}
+{"id": 519, "pred": ["```json\n{\"answer\": \"Option 1\"}\n```"], "gt": "Option 1"}
+{"id": 520, "pred": ["{\"answer\": \"Option 2: clothing advertise done by women worn jeans\"}"], "gt": "Option 2"}
+{"id": 521, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 522, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 523, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 1"}
+{"id": 524, "pred": ["{\"answer\": \"Option 4: Rolex black watch\"}"], "gt": "Option 4"}
+{"id": 525, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 526, "pred": ["{\"answer\": \"Option 2: Disney plus hotstar logo\"}"], "gt": "Option 2"}
+{"id": 527, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 528, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 2"}
+{"id": 529, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 530, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 531, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 5"}
+{"id": 532, "pred": ["{\"answer\": \"Option 2: (vaicom), movie, television\"}"], "gt": "Option 4"}
+{"id": 533, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 534, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 535, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 5"}
+{"id": 536, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 537, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 4"}
+{"id": 538, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 539, "pred": ["{\"answer\": \"Option 7\"}"], "gt": "Option 3"}
+{"id": 540, "pred": ["```json\n{\n  \"answer\": \"Option 4\"\n}\n```"], "gt": "Option 4"}
+{"id": 541, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 3"}
+{"id": 542, "pred": ["```json\n{\n  \"answer\": 4\n}\n```"], "gt": "Option 4"}
+{"id": 543, "pred": ["```json\n{\"answer\": \"None of the options\"}\n```"], "gt": "Option 1"}
+{"id": 544, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 545, "pred": ["```json\n{\n  \"answer\": \"Option 1\"\n}\n```"], "gt": "Option 1"}
+{"id": 546, "pred": ["```json\n{\n  \"answer\": \"Option 2\"\n}\n```"], "gt": "Option 1"}
+{"id": 547, "pred": ["{\"answer\": \"Option 3: people selecting furniture to decorate their house\"}"], "gt": "Option 3"}
+{"id": 548, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 549, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 550, "pred": ["{\"answer\": \"Option 3: bedbath&beyond\"}"], "gt": "Option 3"}
+{"id": 551, "pred": ["```json\n{\"answer\": \"4\"}\n```"], "gt": "Option 4"}
+{"id": 552, "pred": ["```json\n{\"answer\": \"4\"}\n```"], "gt": "Option 4"}
+{"id": 553, "pred": ["```json\n{\"answer\": \"Option 3: bedbath&beyond\"}\n```"], "gt": "Option 3"}
+{"id": 554, "pred": ["{\"answer\": \"Option 2: burger king burger\"}"], "gt": "Option 2"}
+{"id": 555, "pred": ["{\"answer\": \"Option 1: burger king\"}"], "gt": "Option 1"}
+{"id": 556, "pred": ["```json\n{\n  \"answer\": \"4\"\n}\n```"], "gt": "Option 4"}
+{"id": 557, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 558, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 559, "pred": ["{\"answer\": \"Option 3: dunkin\"}"], "gt": "Option 3"}
+{"id": 560, "pred": ["{\"answer\": \"Option 2: dunkin\"}"], "gt": "Option 2"}
+{"id": 561, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 562, "pred": ["{\"answer\": \"Option 2: dunkin\"}"], "gt": "Option 2"}
+{"id": 563, "pred": ["{\"answer\": \"Option 3: dunkin\"}"], "gt": "Option 3"}
+{"id": 564, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 565, "pred": ["{\"answer\": \"Option 5: louis voitton watches\"}"], "gt": "Option 5"}
+{"id": 566, "pred": ["{\"answer\": \"Option 2: louis voitton watches\"}"], "gt": "Option 2"}
+{"id": 567, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 568, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 569, "pred": ["{\"answer\": \"Option 4: a person wearing skechers shoes\"}"], "gt": "Option 4"}
+{"id": 570, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 571, "pred": ["{\"answer\": \"Option 5: skechers\"}"], "gt": "Option 5"}
+{"id": 572, "pred": ["{\"answer\": \"Option 5: skechers shoes\"}"], "gt": "Option 5"}
+{"id": 573, "pred": ["{\"answer\": \"Option 4: skechers shoes\"}"], "gt": "Option 4"}
+{"id": 574, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 575, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 576, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 577, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 578, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 579, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 580, "pred": ["```json\n{\"answer\": \"Option 1\"}\n```"], "gt": "Option 3"}
+{"id": 581, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 582, "pred": ["```json\n{\n  \"answer\": \"Option 2\"\n}\n```"], "gt": "Option 5"}
+{"id": 583, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 584, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 585, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 586, "pred": ["{\"answer\": \"Option 2: \\\"facebook post\\\" of balloons showing likes\"}"], "gt": "Option 2"}
+{"id": 587, "pred": ["```json\n{\n  \"answer\": \"Option 4\"\n}\n```"], "gt": "Option 4"}
+{"id": 588, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 5"}
+{"id": 589, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 590, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 591, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 2"}
+{"id": 592, "pred": ["```json\n{\"answer\": \"None of the options\"}\n```"], "gt": "Option 1"}
+{"id": 593, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 594, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 595, "pred": ["```json\n{\n  \"answer\": \"Option 5\"\n}\n```"], "gt": "Option 1"}
+{"id": 596, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 597, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 598, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 599, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 1"}
+{"id": 600, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 601, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 2"}
+{"id": 602, "pred": ["```json\n{\"answer\": \"Option 1\"}\n```"], "gt": "Option 1"}
+{"id": 603, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 604, "pred": ["{\"answer\": \"Option 4: Laptop on a table\"}"], "gt": "Option 3"}
+{"id": 605, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 3"}
+{"id": 606, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 4"}
+{"id": 607, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 608, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 609, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 1"}
+{"id": 610, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 3"}
+{"id": 611, "pred": ["{\"answer\": \"None of the options match the images provided.\"}"], "gt": "Option 1"}
+{"id": 612, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 5"}
+{"id": 613, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 614, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 615, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 616, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 617, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 618, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 619, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 620, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 621, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 622, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 623, "pred": ["{\"answer\": \"Option 3: Revlon hair nourishing hair color\"}"], "gt": "Option 3"}
+{"id": 624, "pred": ["{\"answer\": \"Option 3: Transform your hair, transform your confidence with Revlon hair color.\"}"], "gt": "Option 3"}
+{"id": 625, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 626, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 627, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 628, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 629, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 630, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 631, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 632, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 633, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 634, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 635, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 636, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 637, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 638, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 639, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 640, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 641, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 642, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 643, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 644, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 645, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 646, "pred": ["{\"answer\": \"Option 3: tractor supply company\"}"], "gt": "Option 3"}
+{"id": 647, "pred": ["```json\n{\n  \"answer\": \"Option 3\"\n}\n```"], "gt": "Option 3"}
+{"id": 648, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 649, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 650, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 651, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 652, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 653, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 654, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 4"}
+{"id": 655, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 656, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 657, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 658, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 659, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 660, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 661, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 662, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 663, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 664, "pred": ["{\"answer\": 2}"], "gt": "Option 2"}
+{"id": 665, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 666, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 667, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 668, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 669, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 1"}
+{"id": 670, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 671, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 672, "pred": ["{\"answer\": \"Option 2: american airlines flight\"}"], "gt": "Option 2"}
+{"id": 673, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 674, "pred": ["{\"answer\": \"Option 5: santa and bath and body works\"}"], "gt": "Option 5"}
+{"id": 675, "pred": ["{\"answer\": \"Option 3:  bath and body works\"}"], "gt": "Option 3"}
+{"id": 676, "pred": ["{\"answer\": \"Option 2: burger king\"}"], "gt": "Option 2"}
+{"id": 677, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 678, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 679, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 680, "pred": ["{\"answer\": \"Option 2: netflix\"}"], "gt": "Option 2"}
+{"id": 681, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 682, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 683, "pred": ["```json\n{\n  \"answer\": \"Option 5\"\n}\n```"], "gt": "Option 5"}
+{"id": 684, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 5"}
+{"id": 685, "pred": ["```json\n{\"answer\": 0}\n```"], "gt": "Option 1"}
+{"id": 686, "pred": ["```json\n{\"answer\": \"None of the options\"}\n```"], "gt": "Option 4"}
+{"id": 687, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 688, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 689, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 690, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 691, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 692, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 693, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 694, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 695, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 4"}
+{"id": 696, "pred": ["{\"answer\": \"Option 3: dipping strawberry in chocolate\"}"], "gt": "Option 3"}
+{"id": 697, "pred": ["{\"answer\": \"Option 2: boars head chocolate hummus\"}"], "gt": "Option 2"}
+{"id": 698, "pred": ["{\"answer\": \"Option 2: snowman opening fridge\"}"], "gt": "Option 2"}
+{"id": 699, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 700, "pred": ["{\"answer\": \"Option 3: woman demonstrating an app. emotion recognition.\"}"], "gt": "Option 3"}
+{"id": 701, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 704, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 705, "pred": ["```json\n{\n  \"answer\": \"Option 4\"\n}\n```"], "gt": "Option 4"}
+{"id": 706, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 707, "pred": ["{\"answer\": \"Option 2: indian king horse viacom movie studio\"}"], "gt": "Option 2"}
+{"id": 708, "pred": ["{\"answer\": \"option 1\"}"], "gt": "Option 1"}
+{"id": 709, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 710, "pred": ["{\"answer\": \"Option 3: diy nightstand sketching wayfair\"}"], "gt": "Option 3"}
+{"id": 711, "pred": ["```json\n{\n  \"answer\": \"Option 4\"\n}\n```"], "gt": "Option 4"}
+{"id": 712, "pred": ["```json\n{\n  \"answer\": 3\n}\n```"], "gt": "Option 3"}
+{"id": 713, "pred": ["```json\n{\n  \"answer\": 1\n}\n```"], "gt": "Option 1"}
+{"id": 714, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 715, "pred": ["```json\n{\n  \"answer\": \"Option 4\"\n}\n```"], "gt": "Option 4"}
+{"id": 716, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 717, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 718, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 719, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 5"}
+{"id": 720, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 721, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 722, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 723, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 5"}
+{"id": 724, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 725, "pred": ["```json\n{\n  \"answer\": 5\n}\n```"], "gt": "Option 5"}
+{"id": 726, "pred": ["{\"answer\": \"Option 7\"}"], "gt": "Option 5"}
+{"id": 727, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 728, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 729, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 730, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 731, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 4"}
+{"id": 732, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 733, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 1"}
+{"id": 734, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 735, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 736, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 737, "pred": ["```json\n{\n  \"answer\": 2\n}\n```"], "gt": "Option 2"}
+{"id": 738, "pred": ["{\"answer\": 5}"], "gt": "Option 5"}
+{"id": 739, "pred": ["```json\n{\"answer\": \"None of the options\"}\n```"], "gt": "Option 5"}
+{"id": 740, "pred": ["```json\n{\"answer\": \"None of the options\"}\n```"], "gt": "Option 3"}
+{"id": 741, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 2"}
+{"id": 742, "pred": ["```json\n{\"answer\": 0}\n```"], "gt": "Option 5"}
+{"id": 743, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 2"}
+{"id": 744, "pred": ["```json\n{\"answer\": \"Option 3\"}\n```"], "gt": "Option 4"}
+{"id": 745, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 1"}
+{"id": 746, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 747, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 5"}
+{"id": 748, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 749, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 750, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 751, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 752, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 753, "pred": ["{\"answer\": \"Option 3: a  Netflix N with red colour\"}"], "gt": "Option 3"}
+{"id": 754, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 755, "pred": ["{\"answer\": \"Option 3: ulta beauty brand logo\"}"], "gt": "Option 3"}
+{"id": 756, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 757, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 758, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 759, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 760, "pred": ["{\"answer\": \"Option 2: Cleaning agent\"}"], "gt": "Option 2"}
+{"id": 761, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 1"}
+{"id": 762, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 763, "pred": ["{\"answer\": \"Option 2: orange basketballs and basketball players\"}"], "gt": "Option 2"}
+{"id": 764, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 765, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 766, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 1"}
+{"id": 767, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 768, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 3"}
+{"id": 769, "pred": ["{\"answer\": \"lays chips\"}"], "gt": "Option 1"}
+{"id": 770, "pred": ["{\"answer\": \"Option 4: lays baked yellow chips\"}"], "gt": "Option 4"}
+{"id": 771, "pred": ["{\"answer\": \"Option 2: lays classic salted baked chips\"}"], "gt": "Option 2"}
+{"id": 772, "pred": ["{\"answer\": \"Option 5: lays crispy baked chips\"}"], "gt": "Option 5"}
+{"id": 773, "pred": ["```json\n{\n  \"answer\": \"5: Medical insurance in long beach islands\"\n}\n```"], "gt": "Option 5"}
+{"id": 774, "pred": ["{\"answer\": \"Option 2: Healthcare in long beach\"}"], "gt": "Option 2"}
+{"id": 775, "pred": ["```json\n{\n  \"answer\": \"Option 1\"\n}\n```"], "gt": "Option 2"}
+{"id": 776, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 777, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 778, "pred": ["{\"answer\": \"Option 3: green character pascal in disney movie repunzel\"}"], "gt": "Option 3"}
+{"id": 779, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 5"}
+{"id": 780, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 781, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 782, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 783, "pred": ["```json\n{\"answer\": \"Option 3\"}\n```"], "gt": "Option 3"}
+{"id": 784, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 4"}
+{"id": 785, "pred": ["```json\n{\"answer\": \"None of the options\"}\n```"], "gt": "Option 3"}
+{"id": 786, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 4"}
+{"id": 787, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 788, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 789, "pred": ["```json\n{\n  \"answer\": 4\n}\n```"], "gt": "Option 4"}
+{"id": 790, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 791, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 792, "pred": ["{\"answer\": \"Option 2: (((gucci))), (jared leto), commercial, pretty\"}"], "gt": "Option 4"}
+{"id": 793, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 3"}
+{"id": 794, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 795, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 796, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 797, "pred": ["```json\n{\n  \"answer\": \"Option 4\"\n}\n```"], "gt": "Option 4"}
+{"id": 798, "pred": ["{\"answer\": \"Option 3: baskin robbin slushes\"}"], "gt": "Option 3"}
+{"id": 799, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 800, "pred": ["```json\n{\n  \"answer\": \"Option 4\"\n}\n```"], "gt": "Option 4"}
+{"id": 801, "pred": ["{\"answer\": \"Option 4: heaven cotton towels having soft fur\"}"], "gt": "Option 4"}
+{"id": 802, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 1"}
+{"id": 803, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 804, "pred": ["{\"answer\": \"Option 3: bed bath and boyond haven cotten towels\"}"], "gt": "Option 3"}
+{"id": 805, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 806, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 807, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 5"}
+{"id": 808, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 3"}
+{"id": 809, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 810, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 4"}
+{"id": 811, "pred": ["{\"answer\": \"Option 2: Graybarelectric comapny with lots of Industrial Control and Automation\"}"], "gt": "Option 2"}
+{"id": 812, "pred": ["{\"answer\": \"Option 3: Graybarelectric comapny products like Bearings\"}"], "gt": "Option 3"}
+{"id": 813, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 814, "pred": ["{\"answer\": \"Option 2: Graybarelectric comapny products Electrical Boxes\"}"], "gt": "Option 2"}
+{"id": 815, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 816, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 3"}
+{"id": 817, "pred": ["{\"answer\": \"Option 2: netflix show \\\"shadow and bone\\\"\"}"], "gt": "Option 2"}
+{"id": 818, "pred": ["{\"answer\": \"Option 2: netflix  production \\\"shadow and bone\\\"\"}"], "gt": "Option 2"}
+{"id": 819, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 820, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 821, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 822, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 823, "pred": ["{\"answer\": \"Option 4: the beatels get back\"}"], "gt": "Option 4"}
+{"id": 824, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 825, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 826, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 827, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 828, "pred": ["{\"answer\": \"Option 2: image of a man wearing using welding helmet shield\"}"], "gt": "Option 2"}
+{"id": 829, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 830, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 831, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 832, "pred": ["{\"answer\": \"Option 4: cheetos underwatrer submarine\"}"], "gt": "Option 4"}
+{"id": 833, "pred": ["{\"answer\": \"Option 4: kids eating cheetos in an underwatrer submarine\"}"], "gt": "Option 4"}
+{"id": 834, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 835, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 836, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 837, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 838, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 839, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 840, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 841, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 842, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 843, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 1"}
+{"id": 844, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 845, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 846, "pred": ["{\"answer\": \"Option 3: image of couple decorating room bedsheet\"}"], "gt": "Option 3"}
+{"id": 847, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 848, "pred": ["{\"answer\": \"Option 2: image of couple changing bedsheet\"}"], "gt": "Option 2"}
+{"id": 849, "pred": ["{\"answer\": \"Option 2: image of couple changing bedsheets decorating room\"}"], "gt": "Option 2"}
+{"id": 850, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 851, "pred": ["```json\n{\"answer\": \"None of the options\"}\n```"], "gt": "Option 2"}
+{"id": 852, "pred": ["```json\n{\"answer\": 0}\n```"], "gt": "Option 4"}
+{"id": 853, "pred": ["```json\n{\"answer\": \"None of the options\"}\n```"], "gt": "Option 3"}
+{"id": 854, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 855, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 4"}
+{"id": 856, "pred": ["{\"answer\": \"chocolate ad various chocolates\"}"], "gt": "Option 1"}
+{"id": 857, "pred": ["{\"answer\": \"Option 2: chocolate ad with oreo biscuit\"}"], "gt": "Option 2"}
+{"id": 858, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 5"}
+{"id": 859, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 860, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 861, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 862, "pred": ["```json\n{\"answer\": 5}\n```"], "gt": "Option 5"}
+{"id": 863, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 1"}
+{"id": 864, "pred": ["```json\n{\n  \"answer\": \"Option 3\"\n}\n```"], "gt": "Option 1"}
+{"id": 865, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 2"}
+{"id": 866, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 1"}
+{"id": 867, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 868, "pred": ["{\"answer\": \"Option 7\"}"], "gt": "Option 4"}
+{"id": 869, "pred": ["```json\n{\n  \"answer\": \"Option 5\"\n}\n```"], "gt": "Option 3"}
+{"id": 870, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 4"}
+{"id": 871, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 872, "pred": ["{\"answer\": \"Option 3: chicken nugget with red dip\"}"], "gt": "Option 3"}
+{"id": 873, "pred": ["```json\n{\"answer\": \"Option 1\"}\n```"], "gt": "Option 1"}
+{"id": 874, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 875, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 876, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 877, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 878, "pred": ["{\"answer\": \"Option 2: skechers shoes\"}"], "gt": "Option 4"}
+{"id": 879, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 5"}
+{"id": 880, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 3"}
+{"id": 881, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 5"}
+{"id": 882, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 883, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 884, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 885, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 886, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 887, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 888, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 889, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 890, "pred": ["{\"answer\": \"Option 2: food\"}"], "gt": "Option 5"}
+{"id": 891, "pred": ["{\"answer\": \"Option 2: estee lauder beauty products\"}"], "gt": "Option 2"}
+{"id": 892, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 893, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 2"}
+{"id": 894, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 895, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 896, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 897, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 898, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 899, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 900, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 901, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 902, "pred": ["```json\n{\n  \"answer\": 3\n}\n```"], "gt": "Option 3"}
+{"id": 903, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 904, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 905, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 5"}
+{"id": 906, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 907, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 908, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 909, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 5"}
+{"id": 910, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 2"}
+{"id": 911, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 912, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 2"}
+{"id": 913, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 914, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 2"}
+{"id": 915, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 916, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 917, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 918, "pred": ["{\"answer\": \"Option 1: ford motor company\"}"], "gt": "Option 1"}
+{"id": 919, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 920, "pred": ["```json\n{\n  \"answer\": \"4\"\n}\n```"], "gt": "Option 4"}
+{"id": 921, "pred": ["```json\n{\n  \"answer\": \"Option 2\"\n}\n```"], "gt": "Option 2"}
+{"id": 922, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 923, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 1"}
+{"id": 924, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 4"}
+{"id": 925, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 926, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 927, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 4"}
+{"id": 928, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 929, "pred": ["{\"answer\": \"Option 4: Dick's shoes.\"}"], "gt": "Option 4"}
+{"id": 930, "pred": ["```json\n{\"answer\": \"Option 1\"}\n```"], "gt": "Option 2"}
+{"id": 931, "pred": ["```json\n{\"answer\": \"Option 5\"}\n```"], "gt": "Option 5"}
+{"id": 932, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 933, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 934, "pred": ["{\"answer\": \"Option 3: Dog food packet containing food.\"}"], "gt": "Option 3"}
+{"id": 935, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 936, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 4"}
+{"id": 937, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 938, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 5"}
+{"id": 939, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 3"}
+{"id": 940, "pred": ["```json\n{\n  \"answer\": 3\n}\n```"], "gt": "Option 3"}
+{"id": 941, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 942, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 943, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 944, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 945, "pred": ["```json\n{\n  \"answer\": 5\n}\n```"], "gt": "Option 5"}
+{"id": 946, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 947, "pred": ["```json\n{\n  \"answer\": 3\n}\n```"], "gt": "Option 3"}
+{"id": 948, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 1"}
+{"id": 949, "pred": ["```json\n{\n  \"answer\": 5\n}\n```"], "gt": "Option 2"}
+{"id": 950, "pred": ["```json\n{\"answer\": \"Option 5\"}\n```"], "gt": "Option 2"}
+{"id": 951, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 1"}
+{"id": 952, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 953, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 954, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 955, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 956, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 957, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 961, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 962, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 963, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 964, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 965, "pred": ["{\"answer\": \"Option 3: outside view of the aeroplane and security checking of the aeroplane\"}"], "gt": "Option 3"}
+{"id": 966, "pred": ["{\"answer\": \"Option 5: a dotted world map by pointing out England, Northern Ireland, Scotland\"}"], "gt": "Option 5"}
+{"id": 967, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 968, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 969, "pred": ["```json\n{\n  \"answer\": 1\n}\n```"], "gt": "Option 1"}
+{"id": 970, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 3"}
+{"id": 971, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 4"}
+{"id": 972, "pred": ["```json\n{\n  \"answer\": \"Option 5\"\n}\n```"], "gt": "Option 5"}
+{"id": 973, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 974, "pred": ["{\"answer\": 5}"], "gt": "Option 5"}
+{"id": 975, "pred": ["```json\n{\"answer\": 0}\n```"], "gt": "Option 1"}
+{"id": 976, "pred": ["```json\n{\"answer\": 5}\n```"], "gt": "Option 5"}
+{"id": 977, "pred": ["{\"answer\": 3}"], "gt": "Option 5"}
+{"id": 978, "pred": ["{\"answer\": \"Option 3: burger king\"}"], "gt": "Option 3"}
+{"id": 979, "pred": ["{\"answer\": \"Option 4: burger king restaurant\"}"], "gt": "Option 4"}
+{"id": 980, "pred": ["{\"answer\": \"Option 5: burger king burger\"}"], "gt": "Option 5"}
+{"id": 981, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 982, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 983, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 984, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 985, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 986, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 987, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 988, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 3"}
+{"id": 989, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 2"}
+{"id": 990, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 991, "pred": ["{\"answer\": \"Option 3: Amazon prime\"}"], "gt": "Option 3"}
+{"id": 992, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 993, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 5"}
+{"id": 994, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 995, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 996, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 997, "pred": ["{\"answer\": \"Option 3: tesla car , black\"}"], "gt": "Option 3"}
+{"id": 998, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 999, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1000, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1001, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1002, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1003, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1004, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1005, "pred": ["{\"answer\": \"Option 3: origami bunny napkin pink napkin woman holding napkin\"}"], "gt": "Option 3"}
+{"id": 1006, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 2"}
+{"id": 1007, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1008, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 5"}
+{"id": 1009, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1010, "pred": ["{\"answer\": \"Option 2: adobe photoshop with logos  advertisement\"}"], "gt": "Option 5"}
+{"id": 1011, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 5"}
+{"id": 1012, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 2"}
+{"id": 1013, "pred": ["{\"answer\": \"Option 3: woman holding a bag ralph lauren\"}"], "gt": "Option 3"}
+{"id": 1014, "pred": ["```json\n{\"answer\": \"Option 3\"}\n```"], "gt": "Option 3"}
+{"id": 1015, "pred": ["{\"answer\": \"Option 2: bag advertisement woman holding bag\"}"], "gt": "Option 2"}
+{"id": 1016, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1017, "pred": ["{\"answer\": \"Option 2: skechers shoe ad children wearing sports shoes\"}"], "gt": "Option 2"}
+{"id": 1018, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1019, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1020, "pred": ["```json\n{\"answer\": \"None of the above\"}\n```"], "gt": "Option 5"}
+{"id": 1021, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 3"}
+{"id": 1022, "pred": ["```json\n{\"answer\": \"None of the above\"}\n```"], "gt": "Option 1"}
+{"id": 1023, "pred": ["```json\n{\"answer\": \"None of the options\"}\n```"], "gt": "Option 2"}
+{"id": 1024, "pred": ["```json\n{\"answer\": \"None of the above\"}\n```"], "gt": "Option 2"}
+{"id": 1025, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 1"}
+{"id": 1026, "pred": ["```json\n{\n  \"answer\": \"Option 3: Mondelez international\"\n}\n```"], "gt": "Option 3"}
+{"id": 1027, "pred": ["```json\n{\n  \"answer\": 3\n}\n```"], "gt": "Option 3"}
+{"id": 1028, "pred": ["```json\n{\n  \"answer\": \"Option 2\"\n}\n```"], "gt": "Option 2"}
+{"id": 1029, "pred": ["```json\n{\n  \"answer\": \"Option 3: Two small chocolate balls exploding in a blue cloud\"\n}\n```"], "gt": "Option 3"}
+{"id": 1030, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1031, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1032, "pred": ["{\"answer\": \"Option 2: rolex shining bright light\"}"], "gt": "Option 2"}
+{"id": 1033, "pred": ["```json\n{\"answer\": \"Option 5\"}\n```"], "gt": "Option 2"}
+{"id": 1034, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 4"}
+{"id": 1035, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 2"}
+{"id": 1036, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1037, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1038, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 4"}
+{"id": 1039, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 1"}
+{"id": 1040, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 5"}
+{"id": 1041, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 1042, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1043, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 1044, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 1"}
+{"id": 1045, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1046, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 3"}
+{"id": 1047, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1048, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1049, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 2"}
+{"id": 1050, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 2"}
+{"id": 1051, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1052, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1053, "pred": ["```json\n{\n  \"answer\": 2\n}\n```"], "gt": "Option 2"}
+{"id": 1054, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1055, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1056, "pred": ["{\"answer\": \"Option 7\"}"], "gt": "Option 4"}
+{"id": 1057, "pred": ["```json\n{\"answer\": \"Option 5\"}\n```"], "gt": "Option 5"}
+{"id": 1058, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1059, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1060, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 3"}
+{"id": 1061, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1062, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1063, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1064, "pred": ["```json\n{\n  \"answer\": \"Option 2: one green tractor in a farm top view\"\n}\n```"], "gt": "Option 2"}
+{"id": 1065, "pred": ["```json\n{\n  \"answer\": \"Option 4\"\n}\n```"], "gt": "Option 4"}
+{"id": 1066, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 2"}
+{"id": 1067, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1068, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1069, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 4"}
+{"id": 1070, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 4"}
+{"id": 1071, "pred": ["```json\n{\n  \"answer\": \"Option 3\"\n}\n```"], "gt": "Option 1"}
+{"id": 1072, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1073, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 3"}
+{"id": 1074, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1075, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1076, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1077, "pred": ["```json\n{\n  \"answer\": 1\n}\n```"], "gt": "Option 1"}
+{"id": 1078, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1079, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1080, "pred": ["```json\n{\"answer\": \"Option 3\"}\n```"], "gt": "Option 4"}
+{"id": 1081, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1082, "pred": ["```json\n{\"answer\": \"Option 3\"}\n```"], "gt": "Option 3"}
+{"id": 1083, "pred": ["```json\n{\"answer\": \"Option 1\"}\n```"], "gt": "Option 1"}
+{"id": 1084, "pred": ["```json\n{\n  \"answer\": \"Option 5\"\n}\n```"], "gt": "Option 5"}
+{"id": 1085, "pred": ["```json\n{\n  \"answer\": 2\n}\n```"], "gt": "Option 2"}
+{"id": 1086, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 4"}
+{"id": 1087, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1088, "pred": ["{\"answer\": \"Option 4: GE Global(General Electric Global)\"}"], "gt": "Option 4"}
+{"id": 1089, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1090, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1091, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 1"}
+{"id": 1092, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1093, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1094, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 2"}
+{"id": 1095, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1096, "pred": ["{\"answer\": \"Option 3: Union pacific train\"}"], "gt": "Option 3"}
+{"id": 1097, "pred": ["{\"answer\": \"Option 4: Union pacific train\"}"], "gt": "Option 4"}
+{"id": 1098, "pred": ["{\"answer\": \"Option 4: Walt-Disney\"}"], "gt": "Option 4"}
+{"id": 1099, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 3"}
+{"id": 1100, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 5"}
+{"id": 1101, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1102, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1103, "pred": ["```json\n{\n  \"answer\": 4\n}\n```"], "gt": "Option 2"}
+{"id": 1104, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1105, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1106, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1107, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1108, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 1"}
+{"id": 1109, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1110, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1111, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1112, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1113, "pred": ["```json\n{\"answer\": 0}\n```"], "gt": "Option 2"}
+{"id": 1114, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1115, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1116, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 4"}
+{"id": 1117, "pred": ["{\"answer\": \"Option 3: a mechanic repairing a car\"}"], "gt": "Option 3"}
+{"id": 1118, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1119, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1120, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1121, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 1"}
+{"id": 1122, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1123, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1124, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1125, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1126, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1127, "pred": ["```json\n{\n  \"answer\": \"Option 2\"\n}\n```"], "gt": "Option 4"}
+{"id": 1128, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 1"}
+{"id": 1129, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1130, "pred": ["```json\n{\n  \"answer\": 5\n}\n```"], "gt": "Option 5"}
+{"id": 1131, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1132, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1133, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1134, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1135, "pred": ["```json\n{\n  \"answer\": 5\n}\n```"], "gt": "Option 5"}
+{"id": 1136, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1137, "pred": ["{\"answer\": \"Option 2: leidos, science,background,ultra HD\"}"], "gt": "Option 2"}
+{"id": 1138, "pred": ["{\"answer\": \"Option 2: leidos holdings,science,Information ,background,ultra HD\"}"], "gt": "Option 2"}
+{"id": 1139, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1140, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1141, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1142, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1143, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1144, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1145, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1146, "pred": ["```json\n{\n  \"answer\": \"Option 2\"\n}\n```"], "gt": "Option 2"}
+{"id": 1147, "pred": ["{\"answer\": \"Option 2: skechers shoes, men, track background, ultra HD 4k\"}"], "gt": "Option 2"}
+{"id": 1148, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1149, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1150, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1151, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1152, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1153, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 1"}
+{"id": 1154, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1155, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 3"}
+{"id": 1156, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1157, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1158, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1159, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 1160, "pred": ["```json\n{\n  \"answer\": \"Option 1\"\n}\n```"], "gt": "Option 4"}
+{"id": 1161, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1162, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1163, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1164, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1165, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1166, "pred": ["{\"answer\": \"Option 5: white dog on middle seat of the car\"}"], "gt": "Option 5"}
+{"id": 1167, "pred": ["{\"answer\": \"Option 3: Lipstick\"}"], "gt": "Option 3"}
+{"id": 1168, "pred": ["{\"answer\": \"Option 2: lips with Lipstick\"}"], "gt": "Option 2"}
+{"id": 1169, "pred": ["{\"answer\": \"Option 4: external Hard disk\"}"], "gt": "Option 4"}
+{"id": 1170, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1171, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1172, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 5"}
+{"id": 1173, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 1"}
+{"id": 1174, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 1175, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1176, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 3"}
+{"id": 1177, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 2"}
+{"id": 1178, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1179, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1180, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1181, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1182, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1183, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1184, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1185, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1186, "pred": ["```json\n{\n  \"answer\": 1\n}\n```"], "gt": "Option 1"}
+{"id": 1187, "pred": ["{\"answer\": \"Option 2: enjoy life. different communities using mastercard for managing financials advertisement by mastercard\"}"], "gt": "Option 2"}
+{"id": 1188, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1189, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1190, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 1191, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1192, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1193, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1194, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1195, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1196, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1197, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1198, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 3"}
+{"id": 1199, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 1200, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 5"}
+{"id": 1201, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 1202, "pred": ["{\"answer\": \"Option 5: best buy dell pencil\"}"], "gt": "Option 5"}
+{"id": 1203, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1204, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1205, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1206, "pred": ["{\"answer\": \"Option 2: best buy dell\"}"], "gt": "Option 2"}
+{"id": 1207, "pred": ["{\"answer\": \"Option 3: General Dynamics defence\"}"], "gt": "Option 3"}
+{"id": 1208, "pred": ["{\"answer\": \"Option 3: General Dynamics and posters\"}"], "gt": "Option 3"}
+{"id": 1209, "pred": ["{\"answer\": \"Option 2: General Dynamics fighter jets\"}"], "gt": "Option 2"}
+{"id": 1210, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1211, "pred": ["{\"answer\": \"Option 2: General Dynamics motors\"}"], "gt": "Option 2"}
+{"id": 1212, "pred": ["```json\n{\n  \"answer\": 3\n}\n```"], "gt": "Option 3"}
+{"id": 1213, "pred": ["{\"answer\": \"Option 2: Sherwin - Williams paints\"}"], "gt": "Option 2"}
+{"id": 1214, "pred": ["{\"answer\": \"Option 2: Sherwin - Williams painting\"}"], "gt": "Option 2"}
+{"id": 1215, "pred": ["{\"answer\": \"Option 2: Sherwin - Williams colors\"}"], "gt": "Option 2"}
+{"id": 1216, "pred": ["```json\n{\"answer\": \"5\"}\n```"], "gt": "Option 5"}
+{"id": 1217, "pred": ["{\"answer\": \"Option 4: Stanley Black&Decker cutters\"}"], "gt": "Option 4"}
+{"id": 1218, "pred": ["```json\n{\n  \"answer\": 2\n}\n```"], "gt": "Option 2"}
+{"id": 1219, "pred": ["{\"answer\": \"Option 4: Stanley Black&Decker household tools\"}"], "gt": "Option 4"}
+{"id": 1220, "pred": ["{\"answer\": \"Option 3: Stanley Black&Decker hardware\"}"], "gt": "Option 3"}
+{"id": 1221, "pred": ["{\"answer\": \"Option 4: Stanley Black&Decker blades\"}"], "gt": "Option 4"}
+{"id": 1222, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1223, "pred": ["{\"answer\": \"Option 3: 3M company\"}"], "gt": "Option 3"}
+{"id": 1224, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1225, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1226, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1227, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1228, "pred": ["```json\n{\n  \"answer\": \"Option 3\"\n}\n```"], "gt": "Option 3"}
+{"id": 1229, "pred": ["```json\n{\n  \"answer\": 3\n}\n```"], "gt": "Option 3"}
+{"id": 1230, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1231, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1232, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1233, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1234, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1235, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1236, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1237, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 2"}
+{"id": 1238, "pred": ["```json\n{\n  \"answer\": \"Option 1\"\n}\n```"], "gt": "Option 2"}
+{"id": 1239, "pred": ["```json\n{\n  \"answer\": 5\n}\n```"], "gt": "Option 3"}
+{"id": 1240, "pred": ["```json\n{\n  \"answer\": 3\n}\n```"], "gt": "Option 4"}
+{"id": 1241, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1242, "pred": ["{\"answer\": \"Option 3: adobe photoshop with logos  advertisement\"}"], "gt": "Option 1"}
+{"id": 1243, "pred": ["{\"answer\": \"Option 3: ford motor company ads\"}"], "gt": "Option 3"}
+{"id": 1244, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 4"}
+{"id": 1245, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1246, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1247, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1248, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1249, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1250, "pred": ["{\"answer\": \"Option 1: wayfair ads\"}"], "gt": "Option 1"}
+{"id": 1251, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1252, "pred": ["{\"answer\": \"Option 1: wayfair logo\"}"], "gt": "Option 1"}
+{"id": 1253, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1254, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1255, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1256, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 5"}
+{"id": 1257, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1258, "pred": ["```json\n{\"answer\": 5}\n```"], "gt": "Option 5"}
+{"id": 1259, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1260, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1261, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1262, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1263, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1264, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1265, "pred": ["```json\n{\"answer\": \"Option 5\"}\n```"], "gt": "Option 5"}
+{"id": 1266, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 2"}
+{"id": 1267, "pred": ["{\"answer\": \"Option 3: NETFLIX\"}"], "gt": "Option 3"}
+{"id": 1268, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1269, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1270, "pred": ["```json\n{\"answer\": \"Option 5\"}\n```"], "gt": "Option 5"}
+{"id": 1271, "pred": ["```json\n{\"answer\": 3}\n```"], "gt": "Option 2"}
+{"id": 1272, "pred": ["{\"answer\": \"Option 2: prada\"}"], "gt": "Option 2"}
+{"id": 1273, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1274, "pred": ["{\"answer\": \"Option 3: PRADA logo in the wall\"}"], "gt": "Option 3"}
+{"id": 1275, "pred": ["{\"answer\": \"Option 2: PRADA advetisement\"}"], "gt": "Option 2"}
+{"id": 1276, "pred": ["{\"answer\": \"Option 2: PRADA ad\"}"], "gt": "Option 2"}
+{"id": 1277, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1278, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1279, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1280, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1281, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1282, "pred": ["{\"answer\": \"Option 4: american express card\"}"], "gt": "Option 4"}
+{"id": 1283, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1284, "pred": ["```json\n{\n  \"answer\": 5\n}\n```"], "gt": "Option 5"}
+{"id": 1285, "pred": ["{\"answer\": 5}"], "gt": "Option 5"}
+{"id": 1286, "pred": ["{\"answer\": \"Option 3: jp morgan home loan\"}"], "gt": "Option 3"}
+{"id": 1287, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1288, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1289, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1290, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1291, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1292, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1293, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 2"}
+{"id": 1294, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1295, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1296, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1297, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1298, "pred": ["{\"answer\": \"Option 3: Pirates, Battle, Ships, Disney, Movie\"}"], "gt": "Option 3"}
+{"id": 1299, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1300, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1301, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1302, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1303, "pred": ["```json\n{\n  \"answer\": \"Option 3: Pirates, Battle, Ships, Disney, Movie\"\n}\n```"], "gt": "Option 3"}
+{"id": 1304, "pred": ["{\"answer\": 2}"], "gt": "Option 2"}
+{"id": 1305, "pred": ["{\"answer\": 5}"], "gt": "Option 5"}
+{"id": 1306, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1307, "pred": ["```json\n{\"answer\": \"Option 5\"}\n```"], "gt": "Option 1"}
+{"id": 1308, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1309, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1310, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1311, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1312, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1313, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1314, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1315, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1316, "pred": ["{\"answer\": 3}"], "gt": "Option 5"}
+{"id": 1317, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1318, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 2"}
+{"id": 1319, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 2"}
+{"id": 1320, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 2"}
+{"id": 1321, "pred": ["```json\n{\n  \"answer\": \"Option 1\"\n}\n```"], "gt": "Option 1"}
+{"id": 1322, "pred": ["{\"answer\": \"Option 5: running race with soes\"}"], "gt": "Option 5"}
+{"id": 1323, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 2"}
+{"id": 1324, "pred": ["{\"answer\": \"Option 3: adidas black and red shoes\"}"], "gt": "Option 3"}
+{"id": 1325, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1326, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1327, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1328, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1329, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 1330, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1331, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 1"}
+{"id": 1332, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1333, "pred": ["```json\n{\"answer\": 5}\n```"], "gt": "Option 5"}
+{"id": 1334, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 3"}
+{"id": 1335, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1336, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1337, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1338, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 1339, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1340, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1341, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1342, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 1"}
+{"id": 1343, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1344, "pred": ["{\"answer\": \"Option 2: a glassed used on car\"}"], "gt": "Option 2"}
+{"id": 1345, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1346, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1347, "pred": ["```json\n{\n  \"answer\": \"Option 1\"\n}\n```"], "gt": "Option 4"}
+{"id": 1348, "pred": ["{\"answer\": \"Option 1: sports store with bascket balls\"}"], "gt": "Option 1"}
+{"id": 1349, "pred": ["{\"answer\": \"Option 5: phone and router\"}"], "gt": "Option 5"}
+{"id": 1350, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1351, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1352, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 3"}
+{"id": 1353, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1354, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1355, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1356, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1357, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1358, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 2"}
+{"id": 1359, "pred": ["{\"answer\": \"Option 3: sneaky sasquatch gameplay in 2d\"}"], "gt": "Option 3"}
+{"id": 1360, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 4"}
+{"id": 1361, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1362, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1363, "pred": ["{\"answer\": \"ww graingier sandbelt hand held machine\"}"], "gt": "Option 1"}
+{"id": 1364, "pred": ["```json\n{\"answer\": \"Option 3\"}\n```"], "gt": "Option 4"}
+{"id": 1365, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1366, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1367, "pred": ["{\"answer\": \"Option 8\"}"], "gt": "Option 3"}
+{"id": 1368, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 5"}
+{"id": 1369, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1370, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1371, "pred": ["{\"answer\": \"Option 2: beautiful woman modelling wearing louis vuitton earrings\"}"], "gt": "Option 2"}
+{"id": 1372, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1373, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1374, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1375, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1376, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1377, "pred": ["{\"answer\": \"Option 3: ciscolive product ultra detailed,master pieced,highest quality,best quality\"}"], "gt": "Option 3"}
+{"id": 1378, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1379, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1380, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 1381, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1382, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 5"}
+{"id": 1383, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1384, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 1385, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1386, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1387, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1388, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1389, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1390, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1391, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 1"}
+{"id": 1392, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1393, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1394, "pred": ["{\"answer\": \"Option 1: lexus motors, white suv\"}"], "gt": "Option 1"}
+{"id": 1395, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 2"}
+{"id": 1396, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1397, "pred": ["```json\n{\n  \"answer\": 2\n}\n```"], "gt": "Option 2"}
+{"id": 1398, "pred": ["```json\n{\n  \"answer\": 2\n}\n```"], "gt": "Option 2"}
+{"id": 1399, "pred": ["```json\n{\"answer\": \"Option 3\"}\n```"], "gt": "Option 3"}
+{"id": 1400, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1401, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1402, "pred": ["{\"answer\": \"Option 3: netflix, cobie smulders, smiling, friends from college\"}"], "gt": "Option 3"}
+{"id": 1403, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1404, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1405, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1406, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 1407, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1408, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1409, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1410, "pred": ["{\"answer\": \"Option 4: golden retriever, eating food, wayfair\"}"], "gt": "Option 4"}
+{"id": 1411, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 3"}
+{"id": 1412, "pred": ["{\"answer\": \"Option 4: amazon box\"}"], "gt": "Option 3"}
+{"id": 1413, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1414, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 1415, "pred": ["{\"answer\": \"Option 8\"}"], "gt": "Option 5"}
+{"id": 1416, "pred": ["```json\n{\n  \"answer\": 2\n}\n```"], "gt": "Option 2"}
+{"id": 1417, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1418, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1419, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1420, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1421, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1422, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 3"}
+{"id": 1423, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 5"}
+{"id": 1424, "pred": ["```json\n{\"answer\": \"Option 2\"}\n```"], "gt": "Option 3"}
+{"id": 1425, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1426, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1427, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1428, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 1429, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 1"}
+{"id": 1430, "pred": ["{\"answer\": \"Option 3: cartoonish devil in a pool\"}"], "gt": "Option 3"}
+{"id": 1431, "pred": ["{\"answer\": \"Option 2: reddish cartoonish devil in a pool\"}"], "gt": "Option 2"}
+{"id": 1432, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 2"}
+{"id": 1433, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1434, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1435, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1436, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 4"}
+{"id": 1437, "pred": ["```json\n{\n  \"answer\": \"None of the options fit the image content.\"\n}\n```"], "gt": "Option 4"}
+{"id": 1438, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1439, "pred": ["```json\n{\n  \"answer\": 4\n}\n```"], "gt": "Option 4"}
+{"id": 1440, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1441, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 5"}
+{"id": 1442, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 1"}
+{"id": 1443, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1444, "pred": ["```json\n{\n  \"answer\": 0\n}\n```"], "gt": "Option 4"}
+{"id": 1445, "pred": ["```json\n{\n  \"answer\": \"Option 2\"\n}\n```"], "gt": "Option 4"}
+{"id": 1446, "pred": ["{\"answer\": 3}"], "gt": "Option 3"}
+{"id": 1447, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 3"}
+{"id": 1448, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 1"}
+{"id": 1449, "pred": ["{\"answer\": \"Option 4: dark background with one neon line\"}"], "gt": "Option 4"}
+{"id": 1450, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 4"}
+{"id": 1451, "pred": ["```json\n{\n  \"answer\": \"Option 3\"\n}\n```"], "gt": "Option 5"}
+{"id": 1452, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 2"}
+{"id": 1453, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 4"}
+{"id": 1454, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 2"}
+{"id": 1455, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 4"}
+{"id": 1456, "pred": ["```json\n{\"answer\": \"Option 4\"}\n```"], "gt": "Option 1"}
+{"id": 1457, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 2"}
+{"id": 1458, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 2"}
+{"id": 1459, "pred": ["{\"answer\": \"Option 2\"}"], "gt": "Option 3"}
+{"id": 1460, "pred": ["{\"answer\": \"None of the above\"}"], "gt": "Option 5"}
+{"id": 1461, "pred": ["{\"answer\": \"Option 3\"}"], "gt": "Option 2"}
+{"id": 1462, "pred": ["{\"answer\": \"Option 7\"}"], "gt": "Option 1"}
+{"id": 1463, "pred": ["{\"answer\": \"Option 5\"}"], "gt": "Option 2"}
+{"id": 1464, "pred": ["{\"answer\": \"Option 7\"}"], "gt": "Option 2"}
+{"id": 1465, "pred": ["{\"answer\": \"Option 7\"}"], "gt": "Option 3"}
+{"id": 1466, "pred": ["{\"answer\": \"None of the above\"}"], "gt": "Option 5"}
+{"id": 1467, "pred": ["{\"answer\": \"Option 1\"}"], "gt": "Option 5"}
+{"id": 1468, "pred": ["{\"answer\": \"Option 4\"}"], "gt": "Option 1"}
